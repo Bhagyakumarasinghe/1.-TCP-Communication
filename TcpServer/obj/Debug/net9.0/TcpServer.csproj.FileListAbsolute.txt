@@ -1,0 +1,14 @@
+D:\PD Projects\TD\TcpServer\bin\Debug\net9.0\TcpServer.exe
+D:\PD Projects\TD\TcpServer\bin\Debug\net9.0\TcpServer.deps.json
+D:\PD Projects\TD\TcpServer\bin\Debug\net9.0\TcpServer.runtimeconfig.json
+D:\PD Projects\TD\TcpServer\bin\Debug\net9.0\TcpServer.dll
+D:\PD Projects\TD\TcpServer\bin\Debug\net9.0\TcpServer.pdb
+D:\PD Projects\TD\TcpServer\obj\Debug\net9.0\TcpServer.GeneratedMSBuildEditorConfig.editorconfig
+D:\PD Projects\TD\TcpServer\obj\Debug\net9.0\TcpServer.AssemblyInfoInputs.cache
+D:\PD Projects\TD\TcpServer\obj\Debug\net9.0\TcpServer.AssemblyInfo.cs
+D:\PD Projects\TD\TcpServer\obj\Debug\net9.0\TcpServer.csproj.CoreCompileInputs.cache
+D:\PD Projects\TD\TcpServer\obj\Debug\net9.0\TcpServer.dll
+D:\PD Projects\TD\TcpServer\obj\Debug\net9.0\refint\TcpServer.dll
+D:\PD Projects\TD\TcpServer\obj\Debug\net9.0\TcpServer.pdb
+D:\PD Projects\TD\TcpServer\obj\Debug\net9.0\TcpServer.genruntimeconfig.cache
+D:\PD Projects\TD\TcpServer\obj\Debug\net9.0\ref\TcpServer.dll

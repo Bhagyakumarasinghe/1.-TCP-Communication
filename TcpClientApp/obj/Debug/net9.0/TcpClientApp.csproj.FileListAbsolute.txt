@@ -1,0 +1,14 @@
+D:\PD Projects\TD\TcpClientApp\bin\Debug\net9.0\TcpClientApp.exe
+D:\PD Projects\TD\TcpClientApp\bin\Debug\net9.0\TcpClientApp.deps.json
+D:\PD Projects\TD\TcpClientApp\bin\Debug\net9.0\TcpClientApp.runtimeconfig.json
+D:\PD Projects\TD\TcpClientApp\bin\Debug\net9.0\TcpClientApp.dll
+D:\PD Projects\TD\TcpClientApp\bin\Debug\net9.0\TcpClientApp.pdb
+D:\PD Projects\TD\TcpClientApp\obj\Debug\net9.0\TcpClientApp.GeneratedMSBuildEditorConfig.editorconfig
+D:\PD Projects\TD\TcpClientApp\obj\Debug\net9.0\TcpClientApp.AssemblyInfoInputs.cache
+D:\PD Projects\TD\TcpClientApp\obj\Debug\net9.0\TcpClientApp.AssemblyInfo.cs
+D:\PD Projects\TD\TcpClientApp\obj\Debug\net9.0\TcpClientApp.csproj.CoreCompileInputs.cache
+D:\PD Projects\TD\TcpClientApp\obj\Debug\net9.0\TcpClientApp.dll
+D:\PD Projects\TD\TcpClientApp\obj\Debug\net9.0\refint\TcpClientApp.dll
+D:\PD Projects\TD\TcpClientApp\obj\Debug\net9.0\TcpClientApp.pdb
+D:\PD Projects\TD\TcpClientApp\obj\Debug\net9.0\TcpClientApp.genruntimeconfig.cache
+D:\PD Projects\TD\TcpClientApp\obj\Debug\net9.0\ref\TcpClientApp.dll
